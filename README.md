@@ -215,5 +215,5 @@ Hasil akhirnya berupa berkas `Aplikasi-Kompresi.exe` di dalam folder `dist`.
 ## Lampiran
 
 - Kode sumber: [`kompresi.py`](kompresi.py)
-- Aplikasi: [`Aplikasi-Kompresi.exe`](Aplikasi-Kompresi.exe)
+- Aplikasi: [`KompresiKu.exe`](Kompresiku.exe)
 - Repository: https://github.com/Dzikrii-05/Kompresi-Berkas
