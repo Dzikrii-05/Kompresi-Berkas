@@ -149,7 +149,7 @@ Sebaiknya dijalankan dari Anaconda Prompt atau terminal, bukan dari Jupyter Note
 
 ### 6.2 Menjalankan Aplikasi (.exe)
 
-1. Unduh [`Aplikasi-Kompresi.exe`](Aplikasi-Kompresi.exe) dari repository ini.
+1. Unduh [`KompresiKu.exe`](KompresiKu.exe) dari repository ini.
 2. Klik dua kali berkas tersebut. Python tidak perlu dipasang.
 3. Jika Windows menampilkan peringatan, pilih **More info** lalu **Run anyway**. Peringatan ini muncul karena aplikasi buatan sendiri belum bertanda tangan digital.
 
@@ -195,10 +195,10 @@ pip install pyinstaller
 2. Jalankan perintah pembuatan aplikasi:
 
 ```
-pyinstaller --onefile --windowed --name "Aplikasi-Kompresi" kompresi.py
+pyinstaller --onefile --windowed --name "KompresiKu" kompresi.py
 ```
 
-Hasil akhirnya berupa berkas `Aplikasi-Kompresi.exe` di dalam folder `dist`.
+Hasil akhirnya berupa berkas `KompresiKu.exe` di dalam folder `dist`.
 
 ## 7. Kesimpulan
 
@@ -215,5 +215,5 @@ Hasil akhirnya berupa berkas `Aplikasi-Kompresi.exe` di dalam folder `dist`.
 ## Lampiran
 
 - Kode sumber: [`kompresi.py`](kompresi.py)
-- Aplikasi: [`KompresiKu.exe`](Kompresiku.exe)
+- Aplikasi: [`KompresiKu.exe`](KompresiKu.exe)
 - Repository: https://github.com/Dzikrii-05/Kompresi-Berkas
